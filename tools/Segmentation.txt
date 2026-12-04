@@ -1,0 +1,1 @@
+exec(open(r"<путь к репозиторию>\tools\fill_holes.py", encoding="utf-8").read())
